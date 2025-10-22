@@ -92,7 +92,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-
+var Control = "git"
 @Composable
 fun Barra_opciones(modifier: Modifier , controller: NavController , context: Context){
     //Barra de opciones
